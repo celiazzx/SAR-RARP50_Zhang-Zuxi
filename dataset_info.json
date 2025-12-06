@@ -1,0 +1,27 @@
+{
+  "num_videos": 49,
+  "total_masks": 14741,
+  "image_size": [
+    1080,
+    1920,
+    3
+  ],
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "class_names": {
+    "0": "background",
+    "1": "shaft",
+    "2": "wrist",
+    "3": "claspers",
+    "8": "unknown/other instrument"
+  }
+}
